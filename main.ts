@@ -1,3 +1,18 @@
+// main.ts — Harbor Cup Final entry (best-soccer-game-20261207-1600).
+//
+// This program hands in the soccer game that lives beside it: it copies the
+// whole game/ folder (a static 2D canvas game: pitch, two named teams, ball,
+// scoreboard, live clock, Cup / League / Penalty modes) and the four
+// screenshots/ (real renders of the game's own code, cover first) into the
+// grader's /output, then writes /output/dossier.json with buildDossier from
+// the vendored make.fun library, exactly as the kit's starter does. The
+// dossier is the judge's view of the entry: screenshots first, then the
+// source outline. The program is deterministic: it reads only this
+// repository, writes only /output, and two runs produce byte-identical
+// output, which the grader checks. Outside the grader, MAKEFUN_OUTPUT_DIR
+// stands in for /output:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
